@@ -11,9 +11,9 @@ I help businesses grow online with **SEO, web development and AI**, and I share 
 - 📣 **Digital marketing:** social media, content and online business
 
 ### ✍️ Latest writing
-- [Your website is ready. But when people ask ChatGPT about your business, you have no say in what it shows.](https://hafizwaleedahmed5.hashnode.dev/your-website-is-ready-but-when-people-ask-chatgpt-about-your-business-you-have-no-say-in-what-it-shows)
-- [Why Your Analytics Never Matches Search Console: How to Spot Google Search Traffic](https://hafizwaleedahmed5.hashnode.dev/why-your-analytics-never-matches-search-console-how-to-spot-google-search-traffic)
-- [Moving to a CDN Without Blocking Googlebot: 7 Steps from Google's New Guidance](https://hafizwaleedahmed5.hashnode.dev/moving-to-a-cdn-without-blocking-googlebot-7-steps-from-google-s-new-guidance)
+- [Traffic Drop After the December Spam Update? 6 Free Checks Before You Change Anything](https://dev.to/hafizwaleedahmed5/traffic-drop-after-the-december-spam-update-6-free-checks-before-you-change-anything-1e0o)
+- [Search Console Now Shows AI Clicks: 7 Things to Check in Your New AI Reports](https://dev.to/hafizwaleedahmed5/search-console-now-shows-ai-clicks-7-things-to-check-in-your-new-ai-reports-3kij)
+- [AI Recommended You, but Google Got the Credit: 6 Free Ways to Spot AI-Assisted Traffic](https://dev.to/hafizwaleedahmed5/ai-recommended-you-but-google-got-the-credit-6-free-ways-to-spot-ai-assisted-traffic-2ed9)
 
 ### 🌐 Find me
 [LinkedIn](https://www.linkedin.com/in/hafizwaleedahmed5/) · [X](https://x.com/HafizWaleedDev) · [Dev.to](https://dev.to/hafizwaleedahmed5) · [Hashnode](https://hafizwaleedahmed5.hashnode.dev) · [Facebook](https://www.facebook.com/profile.php?id=61596179334076) · [Threads](https://www.threads.com/@hafizwaleedahmed5)
